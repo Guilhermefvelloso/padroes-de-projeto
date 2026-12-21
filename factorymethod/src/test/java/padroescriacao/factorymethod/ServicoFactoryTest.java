@@ -19,7 +19,7 @@ class ServicoFactoryTest {
     @Test
     void deveRetornarExcecaoParaServicoInvalido() {
         try {
-            IServico servico = ServicoFactory.criarServico("Cancelamento");
+            IServico servico = ServicoFactory.criarServico("Invalido");
             fail();
         } catch (IllegalArgumentException e) {
             assertEquals("Serviço incompatível", e.getMessage());
